@@ -32,7 +32,8 @@ function Footer() {
             <div className="footer-nav-column">
               <a href="#services" className="footer-link" onClick={(e) => scrollTo(e, '#services')}>Services</a>
               <a href="#" className="footer-link">Instagram</a>
-              <a href="#" className="footer-link">Dribbble</a>
+              <a href="https://www.linkedin.com/in/daniel-agono-05851a439" className="footer-link">LinkedIn</a>
+              <a href="mailto:agonod20@gmail.com" className="footer-link">agonod20@gmail.com</a>
             </div>
           </div>
           <div className="footer-cta">
@@ -40,7 +41,7 @@ function Footer() {
           </div>
         </div>
         <div className="footer-bottom">
-          <p className="footer-copyright">2024 Aperture Studio. All rights reserved.</p>
+          <p className="footer-copyright">2024 Daniel.Dev. All rights reserved.</p>
         </div>
       </div>
     </footer>
